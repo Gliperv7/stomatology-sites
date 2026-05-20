@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="uk">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Annsavi.Dental.Clinic - Композитні вініри</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;family=Hanken+Grotesk:wght@400;600&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+          rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+          rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+          rel="stylesheet"/>
+    <script src="./script.js"></script>
+    <link href="./styles.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-secondary/10">
+    <div class="header-shell px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+        <div class="flex justify-between items-center h-20 gap-4">
+            <div class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">Annsavi.Dental.Clinic
+            </div>
+            <nav class="header-nav hidden lg:flex items-center gap-5">
+                <button class="header-link" data-scroll-target="#results">Результати</button>
+                <button class="header-link" data-scroll-target="#offer-details">Переваги</button>
+                <button class="header-link" data-scroll-target="#doctors">Лікарі</button>
+                <button class="header-link" data-scroll-target="#pricing">Прайс</button>
+                <button class="header-link" data-scroll-target="#contact">Контакти</button>
+            </nav>
+            <div class="header-actions flex items-center gap-2 ml-auto">
+                <button class="cyber-button-primary header-cta font-label-tech text-label-tech px-6 py-3 rounded uppercase tracking-widest"
+                        data-scroll-target="#lead-form">
+                    Записатися
+                </button>
+                <button aria-label="Відкрити меню" class="burger-btn lg:hidden" data-burger-toggle type="button">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+        <nav class="header-nav-mobile lg:hidden flex gap-2 overflow-x-auto pb-3 hidden" data-burger-menu>
+            <button class="header-link" data-scroll-target="#results">Результати</button>
+            <button class="header-link" data-scroll-target="#offer-details">Переваги</button>
+            <button class="header-link" data-scroll-target="#doctors">Лікарі</button>
+            <button class="header-link" data-scroll-target="#pricing">Прайс</button>
+            <button class="header-link" data-scroll-target="#contact">Контакти</button>
+
+        </nav>
+    </div>
+</header>
+<main class="pt-20">
+    <!-- Hero Section -->
+    <section class="relative min-h-[90vh] flex flex-col justify-center bg-grid-pattern hero-background" id="hero">
+        <div class="absolute inset-0 bg-gradient-to-b from-surface/50 to-surface pointer-events-none"></div>
+        <div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full grid grid-cols-1 md:grid-cols-12 gap-gutter items-center py-20">
+            <div class="md:col-span-7 flex flex-col gap-8">
+                <h1 class="font-display-lg text-display-lg text-primary">
+                    Усмішка мрії за 1 візит <br/>
+                    <span class="text-primary-container neon-text-glow">без обточування і болю</span>
+                </h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl border-l-2 border-primary-container pl-6 py-2">
+                    Композитні вініри преміум-рівня. Матеріали: Ivoclar • Asteria • Genial.
+                </p>
+                <div class="hero-media-slider hero-doctor-card">
+                    <img alt="Лікар Annsavi.Dental.Clinic" class="hero-doctor-photo" src="./assets/media/hero-doctor-3-transparent.png"/>
+                </div>
+                <!-- Special Offer Card -->
+                <div class="glass-panel p-8 rounded-lg max-w-md relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-secondary-container"></div>
+                    <div class="font-label-tech text-label-tech text-secondary-container mb-2 tracking-widest">
+                        СПЕЦІАЛЬНА ПРОПОЗИЦІЯ
+                    </div>
+                    <div class="flex items-baseline gap-4 mb-2">
+                        <span class="font-headline-lg text-headline-lg text-primary">39 990 грн</span>
+                        <span class="font-body-lg text-body-lg text-on-surface-variant line-through">69 990 грн</span>
+                    </div>
+                    <div class="inline-block bg-primary-container/10 border border-primary-container text-primary-container font-label-sm text-label-sm px-3 py-1 rounded uppercase mt-2">
+                        Акція діє лише 7 днів
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-4 mt-4">
+                    <button class="cyber-button-primary font-label-tech text-label-tech px-8 py-4 rounded uppercase tracking-widest flex items-center gap-2"
+                            data-scroll-target="#lead-form">
+                        Записатися зараз
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                    </button>
+                    <button class="cyber-button-ghost font-label-tech text-label-tech px-8 py-4 rounded uppercase tracking-widest flex items-center gap-2"
+                            data-scroll-target="#offer-details">
+                        Дізнатися більше
+                        <span class="material-symbols-outlined text-[18px]">info</span>
+                    </button>
+                </div>
+                <div class="flex flex-wrap gap-6 mt-8 pt-8 border-t border-surface-variant">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container">
+                            <span class="material-symbols-outlined text-[20px]">phone</span>
+                        </div>
+                        <div>
+                            <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">
+                                Телефон
+                            </div>
+                            <div class="font-body-md text-body-md text-primary">+380673979769</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container">
+                            <span class="material-symbols-outlined text-[20px]">location_on</span>
+                        </div>
+                        <div>
+                            <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">
+                                Адреса
+                            </div>
+                            <div class="font-body-md text-body-md text-primary">Київ, Лабораторний<br/>провулок, 6</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Results Section -->
+    <section class="py-24 bg-surface-container-lowest" id="results">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div>
+                    <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Фото результатів</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant">15 фото кейсів з
+                        реальними роботами</p>
+                </div>
+                <div class="flex gap-4">
+                    <button class="w-12 h-12 rounded-full border border-surface-variant flex items-center justify-center text-primary hover:border-primary-container hover:text-primary-container transition-colors"
+                            data-slider-prev>
+                        <span class="material-symbols-outlined">arrow_back</span>
+                    </button>
+                    <button class="w-12 h-12 rounded-full border border-surface-variant flex items-center justify-center text-primary hover:border-primary-container hover:text-primary-container transition-colors"
+                            data-slider-next>
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+            <div class="flex gap-8 overflow-x-auto snap-x snap-mandatory scroll-smooth" data-slider-track>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 1."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_2800.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Рівні краї та натуральний об'єм</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 2."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_2833.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Оновлена усмішка за один візит</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 3."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_2834.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Світліша та симетрична усмішка</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 4."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3493.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Мʼяка корекція форми та кольору</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 5."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3494.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Естетична корекція
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Природний вигляд без обточування</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 6."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3496.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Чистий контур і рівний край</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 7."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3498.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Покращення форми фронтальних зубів</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 8."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3499.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Рівні краї та натуральний об'єм</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 9."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3519.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Результат без довгого лікування</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 10."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3522.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Світлий відтінок та точна геометрія</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 11."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3573.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Естетична корекція
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Робота в зоні посмішки</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 12."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3592.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Рівна біла усмішка
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Преміальна білизна та блиск</div>
+                    </div>
+                </div>
+                <div class="glass-panel rounded-lg overflow-hidden group shrink-0 w-[86vw] sm:w-[520px] md:w-auto snap-start"
+                     data-slider-card>
+                    <div class="relative aspect-video overflow-hidden bg-black"><img alt="Композитні вініри 15."
+                                                                                     class="w-full h-full object-contain"
+                                                                                     src="./assets/media/IMG_3499.JPG"/>
+                        <div class="absolute inset-0 ring-1 ring-inset ring-primary-container/20 pointer-events-none"></div>
+                    </div>
+                    <div class="p-6 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-2 uppercase tracking-widest">
+                            Композитні вініри
+                        </div>
+                        <div class="font-body-lg text-body-lg text-primary">Натуральний вигляд і блиск</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Benefits/Offer Details Section -->
+    <section class="py-24 bg-surface relative overflow-hidden" id="offer-details">
+        <!-- Decorative cyber elements -->
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary-container/5 to-transparent pointer-events-none"></div>
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-16">
+            <!-- Left Column: Details -->
+            <div class="lg:col-span-5 flex flex-col justify-center">
+                <div class="inline-block border border-surface-variant px-4 py-2 rounded-full mb-8 w-max">
+                    <span class="font-label-tech text-label-tech text-on-surface-variant uppercase tracking-widest">спеціальна пропозиція</span>
+                </div>
+                <h2 class="font-display-lg text-display-lg text-primary mb-6">
+                    Композитні<br/>
+                    вініри<br/>
+                    <span class="text-primary-container">преміум-рівня</span>
+                </h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-12">
+                    Ідеальна усмішка вже сьогодні. Без обточки, без тривалого лікування, без місяців очікування.
+                    Натуральний дорогий вигляд зубів з індивідуальним підбором форми та кольору.
+                </p>
+                <div class="grid grid-cols-2 gap-6 mb-12">
+                    <div class="glass-panel p-6 rounded-lg neon-border bg-primary-container/5">
+                        <div class="font-label-tech text-label-tech text-primary-container mb-4 tracking-widest">ДІЄ
+                        </div>
+                        <div class="font-display-lg text-display-lg text-primary mb-2">7</div>
+                        <div class="font-headline-md text-headline-md text-on-surface-variant">днів</div>
+                    </div>
+                    <div class="glass-panel p-6 rounded-lg flex flex-col justify-between">
+                        <div>
+                            <div class="font-label-tech text-label-tech text-on-surface-variant mb-2 tracking-widest">
+                                СПЕЦІАЛЬНА ЦІНА
+                            </div>
+                            <div class="flex items-baseline gap-2 mb-2">
+                                <span class="font-headline-lg text-headline-lg text-secondary-container">39 990</span>
+                                <span class="font-body-md text-body-md text-secondary-container">грн</span>
+                            </div>
+                            <div class="font-body-md text-body-md text-on-surface-variant line-through mb-4">69 990
+                                грн
+                            </div>
+                        </div>
+                        <div class="font-label-sm text-label-sm text-on-surface-variant">
+                            Без обточки, без болю, без довгого очікування результату.
+                        </div>
+                    </div>
+                </div>
+                <button class="cyber-button-primary font-label-tech text-label-tech px-8 py-4 rounded uppercase tracking-widest w-full md:w-auto"
+                        data-scroll-target="#lead-form">
+                    Отримати консультацію
+                </button>
+            </div>
+            <!-- Right Column: Bento Grid Benefits -->
+            <div class="lg:col-span-7">
+                <h3 class="font-headline-lg text-headline-lg text-primary mb-8">Ви отримаєте</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Card 1 -->
+                    <div class="glass-panel p-8 rounded-lg hover:border-primary-container transition-colors group">
+                        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary-container mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined">schedule</span>
+                        </div>
+                        <div class="font-label-tech text-label-tech text-primary-container mb-4 tracking-widest uppercase">
+                            СЬОГОДНІ
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Ідеальну усмішку вже за 1
+                            візит.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="glass-panel p-8 rounded-lg hover:border-primary-container transition-colors group">
+                        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary-container mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined">palette</span>
+                        </div>
+                        <div class="font-label-tech text-label-tech text-primary-container mb-4 tracking-widest uppercase">
+                            НАТУРАЛЬНО
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Підбір форми та кольору під ваше
+                            обличчя.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="glass-panel p-8 rounded-lg hover:border-primary-container transition-colors group">
+                        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary-container mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined">spa</span>
+                        </div>
+                        <div class="font-label-tech text-label-tech text-primary-container mb-4 tracking-widest uppercase">
+                            КОМФОРТНО
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">У більшості випадків без анестезії
+                            та стресу.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="glass-panel p-8 rounded-lg hover:border-primary-container transition-colors group">
+                        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary-container mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined">diamond</span>
+                        </div>
+                        <div class="font-label-tech text-label-tech text-primary-container mb-4 tracking-widest uppercase">
+                            ПРЕМІУМ
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Ivoclar, Asteria, Genial — блиск і
+                            довговічність.</p>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="glass-panel p-8 rounded-lg hover:border-primary-container transition-colors group">
+                        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary-container mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined">shield</span>
+                        </div>
+                        <div class="font-label-tech text-label-tech text-primary-container mb-4 tracking-widest uppercase">
+                            БЕЗПЕЧНО
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Мінімальне шліфування емалі та
+                            делікатний протокол встановлення.</p>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="glass-panel p-8 rounded-lg hover:border-primary-container transition-colors group">
+                        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary-container mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined">timer</span>
+                        </div>
+                        <div class="font-label-tech text-label-tech text-primary-container mb-4 tracking-widest uppercase">
+                            ШВИДКО
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Повна зона усмішки за один візит
+                            без місяців очікування.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Doctors Section -->
+    <section class="py-24 bg-surface-container-lowest" id="doctors">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Наші фахівці</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">Лікарі, які працюють із естетикою, функцією
+                    та натуральним результатом</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-12">
+                <!-- Doctor 1 -->
+                <div class="glass-panel rounded-lg overflow-hidden group border border-surface-variant specialist-card">
+                    <div class="aspect-[3/4] overflow-hidden relative">
+                        <img alt="Портрет лікаря Марії"
+                             class="w-full h-full object-cover specialist-photo"
+                             src="/assets/media/ChatGPT%20Image%2020%20мая%202026%20г.,%2013_03_55.png"/>
+                        <!-- Scanner line effect on hover -->
+                        <div class="absolute inset-0 bg-primary-container/10 h-1 translate-y-[-100%] group-hover:animate-[scan_2s_ease-in-out_infinite] blur-sm"></div>
+                    </div>
+                    <div class="p-8 relative bg-surface border-t border-surface-variant">
+                        <div class="absolute top-0 right-8 -translate-y-1/2 w-12 h-12 bg-surface border border-primary-container rounded-full flex items-center justify-center text-primary-container">
+                            <span class="material-symbols-outlined">medical_services</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">Лікар Марина</h3>
+                        <div class="font-label-tech text-label-tech text-primary-container mb-6 uppercase tracking-widest text-[12px]">
+                            Терапевтична та ортопедична стоматологія
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            Досвід роботи 6 років. Випускниця Полтавської медичної академії (стоматологічний
+                            факультет). Спеціалізація КМУ: терапевтична та ортопедична стоматологія.
+                        </p>
+                    </div>
+                </div>
+                <!-- Doctor 2 -->
+                <div class="glass-panel rounded-lg overflow-hidden group border border-surface-variant specialist-card">
+                    <div class="aspect-[3/4] overflow-hidden relative">
+                        <img alt="Portrait of Dr. Maxim, a dental surgeon, seated in a high-tech dental operatory room."
+                             class="w-full h-full object-cover specialist-photo"
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSMVp7CLHcyr9OduxAiUMC2UkmdJ_Japf7v48DRMeXGqJnuM9KSPkR9SfciPphJqQb3V8DtEJFQE4FReLUBi9OAGMNLOsqD-v1DnH_723BnTeQ9kLquI0R8gmiTrqi6hvjE-b4gT82YDQj-nXjEdBlRWpN49ciGJAH5trJfZcRRttj1Ghb_yDEvQwVGdDkFpO9vpxSg5UqEzw0aKwe2dPbPnh1KRBrIOTNfoPWv9H50bn34XfcauiRQ-l8GPiWhHZFgnJGewk_ji4"/>
+                        <!-- Scanner line effect on hover -->
+                        <div class="absolute inset-0 bg-primary-container/10 h-1 translate-y-[-100%] group-hover:animate-[scan_2s_ease-in-out_infinite] blur-sm"></div>
+                    </div>
+                    <div class="p-8 relative bg-surface border-t border-surface-variant">
+                        <div class="absolute top-0 right-8 -translate-y-1/2 w-12 h-12 bg-surface border border-primary-container rounded-full flex items-center justify-center text-primary-container">
+                            <span class="material-symbols-outlined">dentistry</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">Максим</h3>
+                        <div class="font-label-tech text-label-tech text-primary-container mb-6 uppercase tracking-widest text-[12px]">
+                            Терапевтична, ортопедична та хірургічна стоматологія
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            Досвід роботи 6 років. Випускник Київського медичного університету. Працює з терапевтичною,
+                            ортопедичною та хірургічною стоматологією.
+                        </p>
+                    </div>
+                </div>
+                <!-- Doctor 3 -->
+                <div class="glass-panel rounded-lg overflow-hidden group border border-surface-variant specialist-card">
+                    <div class="aspect-[3/4] overflow-hidden relative">
+                        <img alt="Портрет лікаря Інни Сергіївни"
+                             class="w-full h-full object-cover specialist-photo"
+                             src="./assets/media/doctors/IMG_4246.JPG"/>
+                        <div class="absolute inset-0 bg-primary-container/10 h-1 translate-y-[-100%] group-hover:animate-[scan_2s_ease-in-out_infinite] blur-sm"></div>
+                    </div>
+                    <div class="p-8 relative bg-surface border-t border-surface-variant">
+                        <div class="absolute top-0 right-8 -translate-y-1/2 w-12 h-12 bg-surface border border-primary-container rounded-full flex items-center justify-center text-primary-container">
+                            <span class="material-symbols-outlined">medical_services</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">Лікар Інна Сергіївна</h3>
+                        <div class="font-label-tech text-label-tech text-primary-container mb-6 uppercase tracking-widest text-[12px]">
+                            Терапевтична та пародонтологічна стоматологія
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            Досвід роботи 5 років. Випуск КМУ. Спеціалізація: терапевтична та пародонтологічна стоматологія.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Pricing Section -->
+    <section class="py-24 bg-surface" id="pricing">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center mb-16">
+            <h2 class="font-headline-lg text-headline-lg text-primary">Прайс на композитні вініри</h2>
+        </div>
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Pricing Card 1 -->
+            <div class="glass-panel p-8 rounded-lg hover:border-primary-container transition-all hover:translate-y-[-4px] relative overflow-hidden">
+                <div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-primary-container mb-8">
+                    <span class="material-symbols-outlined">shield</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-primary flex flex-wrap items-baseline gap-2 mb-8">
+                    <span>GAENIAL</span>
+                    <span class="text-on-surface-variant text-body-md">—</span>
+                    <span class="text-primary-container">39 990 грн</span>
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary-container text-[18px] mt-1">check</span>
+                        <span class="font-body-md text-body-md text-on-surface-variant">Естетично</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary-container text-[18px] mt-1">check</span>
+                        <span class="font-body-md text-body-md text-on-surface-variant">Доступно</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary-container text-[18px] mt-1">check</span>
+                        <span class="font-body-md text-body-md text-on-surface-variant">Натуральний результат</span>
+                    </li>
+                </ul>
+            </div>
+            <!-- Pricing Card 2 (Highlighted) -->
+            <div class="glass-panel p-8 rounded-lg neon-border bg-primary-container/5 hover:translate-y-[-4px] transition-transform relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-1 bg-primary-container shadow-[0_0_10px_#00fbfb]"></div>
+                <div class="w-12 h-12 rounded bg-primary-container/20 flex items-center justify-center text-primary-container mb-8 border border-primary-container/30">
+                    <span class="material-symbols-outlined">auto_awesome</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-primary flex flex-wrap items-baseline gap-2 mb-8">
+                    <span>ASTERIA</span>
+                    <span class="text-on-surface-variant text-body-md">—</span>
+                    <span class="text-primary-container">59 990 грн</span>
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary-container text-[18px] mt-1">check</span>
+                        <span class="font-body-md text-body-md text-primary">Покращена естетика</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary-container text-[18px] mt-1">check</span>
+                        <span class="font-body-md text-body-md text-primary">Висока міцність</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary-container text-[18px] mt-1">check</span>
+                        <span class="font-body-md text-body-md text-primary">Дорогий вигляд усмішки</span>
+                    </li>
+                </ul>
+            </div>
+            <!-- Pricing Card 3 -->
+            <div class="glass-panel p-8 rounded-lg hover:border-secondary-container transition-all hover:translate-y-[-4px] relative overflow-hidden group">
+                <div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-secondary-container mb-8 group-hover:bg-secondary-container/20 transition-colors">
+                    <span class="material-symbols-outlined">workspace_premium</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-primary flex flex-wrap items-baseline gap-2 mb-8">
+                    <span>IVOCLAR</span>
+                    <span class="text-on-surface-variant text-body-md">—</span>
+                    <span class="text-secondary-container">69 990 грн</span>
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-secondary-container text-[18px] mt-1">check</span>
+                        <span class="font-body-md text-body-md text-on-surface-variant">Преміум-клас</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-secondary-container text-[18px] mt-1">check</span>
+                        <span class="font-body-md text-body-md text-on-surface-variant">Максимальна натуральність</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-secondary-container text-[18px] mt-1">check</span>
+                        <span class="font-body-md text-body-md text-on-surface-variant">Блиск та довговічність</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="py-24 bg-surface-container-lowest border-t border-surface-variant relative overflow-hidden"
+             id="contact">
+        <!-- Decorative blur -->
+        <div class="absolute -bottom-1/2 -right-1/4 w-full h-full bg-primary-container/10 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-16 relative z-10">
+            <!-- Contact Info & Form -->
+            <div>
+                <h2 class="font-headline-lg text-headline-lg text-primary mb-12">Контакти та запис</h2>
+                <div class="space-y-8 mb-12">
+                    <div class="flex gap-4">
+                        <div class="text-primary-container mt-1">
+                            <span class="material-symbols-outlined">location_on</span>
+                        </div>
+                        <div>
+                            <h4 class="font-headline-md text-body-lg text-primary mb-1">Адреса</h4>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Київ, Лабораторний провулок,
+                                6</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="text-primary-container mt-1">
+                            <span class="material-symbols-outlined">call</span>
+                        </div>
+                        <div>
+                            <h4 class="font-headline-md text-body-lg text-primary mb-1">Телефон</h4>
+                            <p class="font-body-md text-body-md text-primary-container font-label-tech tracking-wider">
+                                +380673979769</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="text-primary-container mt-1">
+                            <span class="material-symbols-outlined">send</span>
+                        </div>
+                        <div>
+                            <h4 class="font-headline-md text-body-lg text-primary mb-1">Telegram / WhatsApp</h4>
+                            <p class="font-body-md text-body-md text-on-surface-variant font-label-tech tracking-wider">
+                                0673979769 / 0673979769</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="text-primary-container mt-1">
+                            <span class="material-symbols-outlined">auto_awesome</span>
+                        </div>
+                        <div>
+                            <h4 class="font-headline-md text-body-lg text-primary mb-1">Що ви отримаєте</h4>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Ідеальну усмішку вже сьогодні,
+                                без обточки, без болю та без довгого лікування.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="text-secondary-container mt-1">
+                            <span class="material-symbols-outlined">schedule</span>
+                        </div>
+                        <div>
+                            <h4 class="font-headline-md text-body-lg text-primary mb-1">Акція</h4>
+                            <p class="font-body-md text-body-md text-on-surface-variant">39 990 грн замість 69 990 грн.
+                                Пропозиція діє лише 7 днів.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Form -->
+                <div class="glass-panel p-8 rounded-lg border border-surface-variant">
+                    <form class="space-y-6" id="lead-form">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="relative group">
+                                <input class="cyber-input w-full py-2 font-body-md text-body-md" id="name" placeholder=" "
+                                       type="text"/>
+                                <label class="absolute left-0 top-2 text-on-surface-variant font-body-md text-body-md transition-all group-focus-within:-top-6 group-focus-within:text-[12px] group-focus-within:text-primary-container group-focus-within:font-label-tech group-focus-within:tracking-widest uppercase pointer-events-none"
+                                       for="name">Ваше ім'я</label>
+                            </div>
+                            <div class="relative group">
+                                <input class="cyber-input w-full py-2 font-body-md text-body-md" id="phone" placeholder=" "
+                                       type="tel"/>
+                                <label class="absolute left-0 top-2 text-on-surface-variant font-body-md text-body-md transition-all group-focus-within:-top-6 group-focus-within:text-[12px] group-focus-within:text-primary-container group-focus-within:font-label-tech group-focus-within:tracking-widest uppercase pointer-events-none"
+                                       for="phone">Номер телефону</label>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <input class="cyber-input w-full py-2 font-body-md text-body-md" id="comment" placeholder=" "
+                                   type="text"/>
+                            <label class="absolute left-0 top-2 text-on-surface-variant font-body-md text-body-md transition-all group-focus-within:-top-6 group-focus-within:text-[12px] group-focus-within:text-primary-container group-focus-within:font-label-tech group-focus-within:tracking-widest uppercase pointer-events-none"
+                                   for="comment">Коментар</label>
+                        </div>
+                        <div class="space-y-4">
+                            <fieldset class="glass-panel p-4 rounded border border-surface-variant">
+                                <legend class="font-body-lg text-body-lg text-primary mb-3">Який відтінок вінірів вас цікавить?</legend>
+                                <div class="space-y-2 text-on-surface-variant">
+                                    <label class="flex items-start gap-3 cursor-pointer">
+                                        <input class="mt-1 text-primary-container focus:ring-primary-container" name="veneer_shade" required type="radio" value="Білосніжний"/>
+                                        <span class="font-body-md text-body-md">Білосніжний (максимально білий)</span>
+                                    </label>
+                                    <label class="flex items-start gap-3 cursor-pointer">
+                                        <input class="mt-1 text-primary-container focus:ring-primary-container" name="veneer_shade" type="radio" value="Натуральний"/>
+                                        <span class="font-body-md text-body-md">Натуральний (схожий на колір природного зуба)</span>
+                                    </label>
+                                    <label class="flex items-start gap-3 cursor-pointer">
+                                        <input class="mt-1 text-primary-container focus:ring-primary-container" name="veneer_shade" type="radio" value="Ще не визначився"/>
+                                        <span class="font-body-md text-body-md">Ще не визначився — хочу порадитись з лікарем</span>
+                                    </label>
+                                </div>
+                            </fieldset>
+
+                            <fieldset class="glass-panel p-4 rounded border border-surface-variant">
+                                <legend class="font-body-lg text-body-lg text-primary mb-3">Чи є у вас нелікований карієс на даний момент?</legend>
+                                <div class="space-y-2 text-on-surface-variant">
+                                    <label class="flex items-start gap-3 cursor-pointer">
+                                        <input class="mt-1 text-primary-container focus:ring-primary-container" name="untreated_caries" required type="radio" value="Ні, все проліковано"/>
+                                        <span class="font-body-md text-body-md">Ні, все вже проліковано</span>
+                                    </label>
+                                    <label class="flex items-start gap-3 cursor-pointer">
+                                        <input class="mt-1 text-primary-container focus:ring-primary-container" name="untreated_caries" type="radio" value="Так, є"/>
+                                        <span class="font-body-md text-body-md">Так, є — ще не звертався</span>
+                                    </label>
+                                    <label class="flex items-start gap-3 cursor-pointer">
+                                        <input class="mt-1 text-primary-container focus:ring-primary-container" name="untreated_caries" type="radio" value="Не впевнений"/>
+                                        <span class="font-body-md text-body-md">Не впевнений, потрібна консультація</span>
+                                    </label>
+                                </div>
+                            </fieldset>
+
+                            <fieldset class="glass-panel p-4 rounded border border-surface-variant">
+                                <legend class="font-body-lg text-body-lg text-primary mb-3">Чи є коронки або імпланти на передніх зубах?</legend>
+                                <div class="space-y-2 text-on-surface-variant">
+                                    <label class="flex items-start gap-3 cursor-pointer">
+                                        <input class="mt-1 text-primary-container focus:ring-primary-container" name="front_crowns_implants" required type="radio" value="Ні"/>
+                                        <span class="font-body-md text-body-md">Ні</span>
+                                    </label>
+                                    <label class="flex items-start gap-3 cursor-pointer">
+                                        <input class="mt-1 text-primary-container focus:ring-primary-container" name="front_crowns_implants" type="radio" value="Так, є"/>
+                                        <span class="font-body-md text-body-md">Так, є</span>
+                                    </label>
+                                    <label class="flex items-start gap-3 cursor-pointer">
+                                        <input class="mt-1 text-primary-container focus:ring-primary-container" name="front_crowns_implants" type="radio" value="Не знаю точно"/>
+                                        <span class="font-body-md text-body-md">Не знаю точно</span>
+                                    </label>
+                                </div>
+                            </fieldset>
+                        </div>
+                        <button class="cyber-button-primary w-full py-4 rounded font-label-tech text-label-tech uppercase tracking-widest mt-2"
+                                type="button">
+                            Відправити запит
+                        </button>
+                        <p class="hidden text-primary-container font-label-tech text-label-tech uppercase tracking-widest pt-2"
+                           id="form-feedback">Заявку прийнято. Ми зв'яжемося з вами найближчим часом.</p>
+                    </form>
+                </div>
+            </div>
+            <!-- Google Maps Area -->
+            <div class="relative rounded-lg overflow-hidden border border-surface-variant h-full min-h-[500px] bg-surface-container-low">
+                <iframe
+                        class="absolute inset-0 w-full h-full"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        src="https://www.google.com/maps?q=%D0%9A%D0%B8%D1%97%D0%B2,%20%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B2%D1%83%D0%BB%D0%BE%D0%BA,%206&output=embed"
+                        title="Карта: Київ, Лабораторний провулок, 6">
+                </iframe>
+                <div class="absolute bottom-4 left-4 right-4 glass-panel p-4 rounded text-center border-surface-variant backdrop-blur-md">
+                    <div class="font-label-tech text-label-tech text-primary-container mb-1 tracking-widest uppercase text-[12px]">
+                        Локація
+                    </div>
+                    <div class="font-headline-sm text-headline-sm text-primary mb-2">Київ, Лабораторний провулок, 6</div>
+                    <a class="text-on-surface-variant hover:text-primary-container text-label-sm font-label-sm uppercase tracking-wider underline underline-offset-4 transition-colors"
+                       href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9A%D0%B8%D1%97%D0%B2,%20%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B2%D1%83%D0%BB%D0%BE%D0%BA,%206"
+                       rel="noopener noreferrer" target="_blank">Відкрити локацію</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Certificates Section -->
+    <section class="py-24 bg-surface-container-lowest border-t border-surface-variant" id="certificates">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="mb-12">
+                <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Дипломи та ліцензії</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">Підтвердження кваліфікації фахівців та
+                    офіційна ліцензія клініки</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                <article class="glass-panel rounded-lg border border-surface-variant overflow-hidden cert-card">
+                    <div class="cert-media">
+                        <img alt="Диплом магістра стоматолога"
+                             class="cert-image cert-rotate-90"
+                             src="./assets/media/certificates/IMG_7546.JPG"/>
+                    </div>
+                    <div class="p-5 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container uppercase tracking-widest mb-2">
+                            Документ 01
+                        </div>
+                        <p class="font-body-md text-body-md text-primary">Диплом магістра за спеціальністю
+                            «Стоматологія»</p>
+                    </div>
+                </article>
+                <article class="glass-panel rounded-lg border border-surface-variant overflow-hidden cert-card">
+                    <div class="cert-media">
+                        <img alt="Диплом молодшого спеціаліста"
+                             class="cert-image cert-rotate-90"
+                             src="./assets/media/certificates/IMG_7547.JPG"/>
+                    </div>
+                    <div class="p-5 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container uppercase tracking-widest mb-2">
+                            Документ 02
+                        </div>
+                        <p class="font-body-md text-body-md text-primary">Диплом молодшого спеціаліста з
+                            ортопедичної стоматології</p>
+                    </div>
+                </article>
+                <article class="glass-panel rounded-lg border border-surface-variant overflow-hidden cert-card">
+                    <div class="cert-media">
+                        <img alt="Ліцензія МОЗ України на медичну практику"
+                             class="cert-image"
+                             src="./assets/media/certificates/IMG_7544.PNG"/>
+                    </div>
+                    <div class="p-5 border-t border-surface-variant">
+                        <div class="font-label-tech text-label-tech text-primary-container uppercase tracking-widest mb-2">
+                            Документ 03
+                        </div>
+                        <p class="font-body-md text-body-md text-primary">Ліцензія МОЗ України на медичну практику</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Section -->
+    <section class="py-24 bg-surface" id="faq">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="mb-12">
+                <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Часті питання</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">Відповіді на основні питання перед записом
+                    на консультацію</p>
+            </div>
+            <div class="space-y-4">
+                <details class="faq-item glass-panel rounded-lg border border-surface-variant p-6" open>
+                    <summary class="faq-question">
+                        Вітаю! Яка вартість вінірів?
+                        <span class="faq-icon material-symbols-outlined">add</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Вартість вінірів:</p>
+                        <p>Gaenial: 1 зуб — 5990 грн / 2990 грн, 18 одиниць — 90 000 грн / 39 990 грн.</p>
+                        <p>Asteria: 1 зуб — 7000 грн / 3500 грн, 18 одиниць — 110 000 грн / 54 990 грн.</p>
+                        <p>Ivoclar: 1 зуб — 9000 грн / 4500 грн, 18 одиниць — 130 000 грн / 64 990 грн.</p>
+                    </div>
+                </details>
+                <details class="faq-item glass-panel rounded-lg border border-surface-variant p-6">
+                    <summary class="faq-question">
+                        Яка ваша локація?
+                        <span class="faq-icon material-symbols-outlined">add</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Ми знаходимося за адресою: м. Київ, Лабораторний провулок, 6.</p>
+                    </div>
+                </details>
+                <details class="faq-item glass-panel rounded-lg border border-surface-variant p-6">
+                    <summary class="faq-question">
+                        Яка кількість вінірів входить в акційну ціну?
+                        <span class="faq-icon material-symbols-outlined">add</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>У акційну ціну входить 18 вінірів — повна зона посмішки.</p>
+                    </div>
+                </details>
+                <details class="faq-item glass-panel rounded-lg border border-surface-variant p-6">
+                    <summary class="faq-question">
+                        Скільки часу тримаються вініри?
+                        <span class="faq-icon material-symbols-outlined">add</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>У середньому вініри гарно носяться 7–10 років, після чого може знадобитися корекція.</p>
+                    </div>
+                </details>
+                <details class="faq-item glass-panel rounded-lg border border-surface-variant p-6">
+                    <summary class="faq-question">
+                        Чи є гарантія?
+                        <span class="faq-icon material-symbols-outlined">add</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Так, гарантія діє 1 рік.</p>
+                    </div>
+                </details>
+                <details class="faq-item glass-panel rounded-lg border border-surface-variant p-6">
+                    <summary class="faq-question">
+                        Чи можна ставити вініри на мости, коронки?
+                        <span class="faq-icon material-symbols-outlined">add</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Ні, на мости та коронки вініри не встановлюються.</p>
+                    </div>
+                </details>
+                <details class="faq-item glass-panel rounded-lg border border-surface-variant p-6">
+                    <summary class="faq-question">
+                        Чи потрібно лікування зубів перед встановленням вінірів?
+                        <span class="faq-icon material-symbols-outlined">add</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Так, рекомендуємо консультацію лікаря, щоб визначити, чи потрібне лікування зубів перед
+                            процедурою.</p>
+                    </div>
+                </details>
+                <details class="faq-item glass-panel rounded-lg border border-surface-variant p-6">
+                    <summary class="faq-question">
+                        Чи сипляться власні зуби?
+                        <span class="faq-icon material-symbols-outlined">add</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Ні. Проводиться лише мінімальне шліфування емалі, тому власні зуби залишаються здоровими.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-gap bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-secondary/10 flex flex-col md:flex-row justify-between items-center py-12 px-margin-mobile md:px-margin-desktop gap-gutter max-w-container-max mx-auto">
+    <div class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface">Annsavi.Dental.Clinic</div>
+    <p class="font-body-md text-body-md text-secondary dark:text-secondary text-center md:text-left max-w-2xl">
+        Композитні вініри преміум-рівня. Усмішка за 1 візит. Телефон: +380673979769
+    </p>
+    <div class="flex gap-6">
+        <a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 hover:translate-y-[-2px]"
+           href="#contact">Контакти</a>
+        <a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 hover:translate-y-[-2px]"
+           href="https://t.me/+380673979769"
+           rel="noopener noreferrer" target="_blank">Телеграм</a>
+        <a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 hover:translate-y-[-2px]"
+           href="https://wa.me/380673979769"
+           rel="noopener noreferrer" target="_blank">WhatsApp</a>
+        <a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 hover:translate-y-[-2px]"
+           href="https://www.tiktok.com/@annsavi_dental_clinic?_r=1&_t=ZS-96WAxiHJBsT"
+           rel="noopener noreferrer" target="_blank">TikTok</a>
+        <a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 hover:translate-y-[-2px]"
+           href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9A%D0%B8%D1%97%D0%B2,%20%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B2%D1%83%D0%BB%D0%BE%D0%BA,%206"
+           rel="noopener noreferrer" target="_blank">Локація</a>
+    </div>
+</footer>
+</body>
+</html>
